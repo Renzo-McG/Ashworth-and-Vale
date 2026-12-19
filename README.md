@@ -6,7 +6,7 @@ A polished, responsive website for a fictional residential design-and-build comp
 
 ## Live preview
 
-[View the complete demo site on GitHub Pages](https://renzo-mcg.github.io/Ashworth-and-Vale/)
+[View the complete demo site](https://ashworth-vale.akaristudio.co.uk/)
 
 ## About the project
 

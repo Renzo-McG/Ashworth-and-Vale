@@ -33,6 +33,21 @@ If this guide, a vault brief, and the current implementation disagree:
 
 The desired impression is: **what if Google or Apple approached residential design and build?** That means clean, calm, modern, precise, spacious, and quietly premium—not cold, corporate, trendy for its own sake, or visually overworked.
 
+## Planned hosting move
+
+Prepared on 19 December 2026, not yet done. The live demo stays on GitHub Pages until the owner approves the cutover. The move then makes the repository private under `Akari-Studio`.
+
+Cloudflare Pages settings (framework preset: none, production branch: `main`, output directory: `_site`). Build command:
+
+```sh
+mkdir _site && find . -maxdepth 1 -type f -name '*.html' ! -name 'test.html' ! -name 'components-preview.html' -exec cp '{}' _site/ \; && cp -R assets _site/assets
+```
+
+This produced the same 24 files as the live site. Two differences to handle:
+
+- Cloudflare shows the home page for unknown addresses unless the site has a `404.html`. There is none yet, so add one first.
+- Cloudflare redirects `/services.html` to `/services`. Existing links keep working.
+
 ## Audience and message
 
 The primary audience is a homeowner considering a meaningful renovation or extension who wants:
